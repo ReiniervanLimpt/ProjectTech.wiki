@@ -26,3 +26,4 @@ As a "online dater", i want my information to be secure, so that only i can adju
 
 With these job and user stories i created a site map to clarify how many pages i would need to meet the specified demands.
 
+![](/sitemap.png)
