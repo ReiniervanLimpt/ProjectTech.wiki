@@ -30,3 +30,4 @@ With these job and user stories i created a site map to clarify how many pages i
 
 ## Wireframes
 
+![wireframes_Tekengebied 1](https://user-images.githubusercontent.com/36195440/58383420-d2549c00-7fd6-11e9-8e96-ea75c76586ba.png)
