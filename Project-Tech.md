@@ -8,7 +8,7 @@ To better specify the needs of my users i have written a couple of job stories t
 * When i look for a fun date on the internet, i want to know which characteristics are used to match participants, so i can determine if my to be partner has something in common with me. **MUST HAVE**
 * When i am matched with another participant, i want to be able to communicate with my matched partner, so that i can ask them out on a date or find out if they are interested in me. **COULD HAVE**
 * When i have created an account, i want to be able to scroll through potential matches whose characteristics meet my preferences, so that i can find someone i would like to go on a date with. **SHOULD HAVE**
-* When i look for a place to eat, i want it to be at a place i feel comfortable at, so that i can go on a date in a place i feel at ease ** SHOULD HAVE**
+* When i look for a place to eat, i want it to be at a place i feel comfortable at, so that i can go on a date in a place i feel at ease **SHOULD HAVE**
 * When i log into my account, i want to be able to adjust my preferences and settings, so that i can adjust what kind of partner i am looking for or want to be found by **WOULD HAVE**
 
 ## user stories
