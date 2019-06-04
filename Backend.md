@@ -35,11 +35,11 @@ In the current version of foodlove users can register by submitting their favour
 create by typing `touch .env`
 _the code for running a local database is commented out, to run locally it needs the .env file which requires the following fields_
 
-`DB_HOST=// [localhost]`
-`DB_USER=// [root]`
-`DB_NAME=// [your db name]`
-`DB_PASSWORD=// [your db password]`
-`SESSION_SECRET= [your session secret]`
+* `DB_HOST=// [localhost]`
+* `DB_USER=// [root]`
+* `DB_NAME=// [your db name]`
+* `DB_PASSWORD=// [your db password]`
+* `SESSION_SECRET= [your session secret]`
 
 I used the following tutorial to host my database: https://codeforgeek.com/mongodb-atlas-node-js/
 
