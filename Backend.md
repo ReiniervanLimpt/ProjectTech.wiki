@@ -23,7 +23,7 @@ In the current version of foodlove users can register by submitting their favour
 
 1: make sure you have **node** installed. install mongoDB using `brew install mongodb`
 
-2: clone the repo by typing this in your **terminal**: git clone https://github.com/ReiniervanLimpt/ProjectTech.git
+2: clone the repo by typing this in your **terminal**: `git clone https://github.com/ReiniervanLimpt/ProjectTech.git`
 
 3: install the application with `npm install`
 
