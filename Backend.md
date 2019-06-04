@@ -1,10 +1,10 @@
-# Foodlove was built using nodejs
+# Foodlove is built using nodejs
 
 ## required packages
 * Express
 >  Express is used for serving up webpages through HTTP requests, it is also used for assigning user sessions to users who are logged in allowing them to see other registered users.
 
-*express-session
+* express-session
 >  after logging in users are assigned a session (cookie) identifying them as the user they are logged in as 
 
 * bodyparser
