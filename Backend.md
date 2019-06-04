@@ -1,4 +1,7 @@
-# Foodlove is built using nodejs
+# built using nodejs
+
+## Foodlove
+In the current version of foodlove users can register by submitting their favourite food and place to eat, passwords are hashed for safety and reasons. All data is stored in the cloud. Users can use the filter option in matches to look for someone who enjoys eating the selected cuisine.
 
 ## required packages
 * Express
@@ -16,4 +19,8 @@
 * argon2
 >  Argon2 hashes the passwords of users registering to the webapp, the hash is later used to check if the password matches the one the user submits while logging in.
 
-## Site structure
+## how to install Foodlove
+
+clone 
+
+
