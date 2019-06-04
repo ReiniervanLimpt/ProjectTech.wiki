@@ -1,0 +1,19 @@
+# Foodlove was built using nodejs
+
+## required packages
+* Express
+>  Express is used for serving up webpages through HTTP requests, it is also used for assigning user sessions to users who are logged in allowing them to see other registered users.
+
+*express-session
+>  after logging in users are assigned a session (cookie) identifying them as the user they are logged in as 
+
+* bodyparser
+>  Extracts the data from forms submitted by a POST requests, it parses the data into useable data in my database.
+
+* mongoDB
+>  MongoDB is the database in which i store my data, after having it run locally for a while i have now made a collection on a mongoDB Atlas cloud server
+
+* argon2
+>  Argon2 hashes the passwords of users registering to the webapp, the hash is later used to check if the password matches the one the user submits while logging in.
+
+## Site structure
