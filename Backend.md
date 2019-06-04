@@ -27,10 +27,9 @@ In the current version of foodlove users can register by submitting their favour
 create by typing `touch .env`
 _the code for running a local database is commented out, to run locally it needs the .env file which would be setup like this_
 
-DB_HOST=[localhost]
-DB_PORT=[port]
-DB_USER=[root]
-DB_NAME=[your database name]
-DB_PASSWORD=[your database password]
-
+`DB_HOST=// [localhost]`
+`DB_USER=// [root]`
+`DB_NAME=// [your db name]`
+`DB_PASSWORD=// [your db password]`
+`SESSION_SECRET= [your session secret]`
 
