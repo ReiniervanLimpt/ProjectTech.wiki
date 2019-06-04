@@ -21,15 +21,28 @@ In the current version of foodlove users can register by submitting their favour
 
 ## how to install Foodlove
 
-1: clone the repo by typing this in your **terminal**: git clone https://github.com/ReiniervanLimpt/ProjectTech.git
+1: make sure you have **node** installed. install mongoDB using `brew install mongodb`
 
-2: create the .env file, this file stores your valuable information to connect to databases.
+2: clone the repo by typing this in your **terminal**: git clone https://github.com/ReiniervanLimpt/ProjectTech.git
+
+3: install the application with `npm install`
+
+4: create the .env file, this file stores your valuable information to connect to databases.
 create by typing `touch .env`
-_the code for running a local database is commented out, to run locally it needs the .env file which would be setup like this_
+_the code for running a local database is commented out, to run locally it needs the .env file which requires the following fields_
 
 `DB_HOST=// [localhost]`
 `DB_USER=// [root]`
 `DB_NAME=// [your db name]`
 `DB_PASSWORD=// [your db password]`
 `SESSION_SECRET= [your session secret]`
+
+I used the following tutorial to host my database: https://codeforgeek.com/mongodb-atlas-node-js/
+
+5: make the directory in which you will place your database: `mkdir db`, open mongo for connections: `mongod --dbpath db`
+if everything goes right the terminal should read: waiting for connections on port <your specified port>
+
+6: Foodlove is now ready to use, write `npm start` and visit your localhost in the browser!
+
+
 
