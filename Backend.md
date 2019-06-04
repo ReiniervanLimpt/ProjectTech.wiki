@@ -30,7 +30,7 @@ _the code for running a local database is commented out, to run locally it needs
 DB_HOST=[localhost]
 DB_PORT=[port]
 DB_USER=[root]
-DB_NAME={your database name}
-DB_PASSWORD={your database password}
+DB_NAME=[your database name]
+DB_PASSWORD=[your database password]
 
 
