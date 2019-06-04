@@ -2,6 +2,8 @@
 
 ## Foodlove
 In the current version of foodlove users can register by submitting their favourite food and place to eat, passwords are hashed for safety and reasons. All data is stored in the cloud. Users can use the filter option in matches to look for someone who enjoys eating the selected cuisine.
+***
+
 
 ## required packages
 * Express
@@ -18,6 +20,8 @@ In the current version of foodlove users can register by submitting their favour
 
 * argon2
 >  Argon2 hashes the passwords of users registering to the webapp, the hash is later used to check if the password matches the one the user submits while logging in.
+***
+
 
 ## how to install Foodlove
 
@@ -41,6 +45,7 @@ I used the following tutorial to host my database: https://codeforgeek.com/mongo
 
 5: make the directory in which you will place your database: `mkdir db`, open mongo for connections: `mongod --dbpath db`
 if everything goes right the terminal should read: waiting for connections on port <your specified port>
+(from backend-lecture-4 slides)
 
 6: Foodlove is now ready to use, write `npm start` and visit your localhost in the browser!
 
