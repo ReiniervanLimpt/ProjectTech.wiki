@@ -51,7 +51,7 @@ if everything goes right the terminal should read: waiting for connections on po
 
 *** included files
 
-
+![structure_Tekengebied 1](https://user-images.githubusercontent.com/36195440/58917014-87006300-8725-11e9-8cc6-54ffac917305.png)
 
 
 
