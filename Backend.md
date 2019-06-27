@@ -50,11 +50,13 @@ My webapp is deployed with a database stored on mongoAtlas, this is a cloud serv
 * `your connection string would lookg like this:` 
 > "mongodb+srv://" + process.env.DB_ATLAS_USER + ":" + process.env.DB_ATLAS_PASSWORD + "@foodlove-i09d7.mongodb.net/test?retryWrites=true&w=majority"
 
+![database structuur_Tekengebied 1](https://user-images.githubusercontent.com/36195440/60253526-97db6900-98cc-11e9-99ce-0210b24057a7.png)
+
+I used the following tutorial to host my database: https://codeforgeek.com/mongodb-atlas-node-js/
+
 
 ***
 
-
-I used the following tutorial to host my database: https://codeforgeek.com/mongodb-atlas-node-js/
 
 5: make the directory in which you will place your database: `mkdir db`, open mongo for connections: `mongod --dbpath db`
 if everything goes right the terminal should read: waiting for connections on port <your specified port>
