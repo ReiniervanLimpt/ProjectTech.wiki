@@ -41,12 +41,18 @@ _the code for running a local database is commented out, to run locally it needs
 * `DB_PASSWORD=// [your db password]`
 * `SESSION_SECRET= [your session secret]`
 
+***
+
 My webapp is deployed with a database stored on mongoAtlas, this is a cloud service allowing the db to be accessed from everywhere. To access your atlas db i would recommend adding 2 more values in the .env file, for instance:
 
 * `DB_ATLAS_USER= [incorporate this username in the connection url to your MongoClient (process.env.DB_ATLAS_USER)]`
 * `DB_ATLAS_PASSWORD= [incorporate this password in the connection url to your MongoClient (process.env.DB_ATLAS_PASSWORD)]`
 * `your connection string would lookg like this:` 
-'"mongodb+srv://" + process.env.DB_ATLAS_USER + ":" + process.env.DB_ATLAS_PASSWORD + "@foodlove-i09d7.mongodb.net/test?retryWrites=true&w=majority"'
+> "mongodb+srv://" + process.env.DB_ATLAS_USER + ":" + process.env.DB_ATLAS_PASSWORD + "@foodlove-i09d7.mongodb.net/test?retryWrites=true&w=majority"
+
+
+***
+
 
 I used the following tutorial to host my database: https://codeforgeek.com/mongodb-atlas-node-js/
 
