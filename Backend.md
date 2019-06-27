@@ -45,7 +45,8 @@ My webapp is deployed with a database stored on mongoAtlas, this is a cloud serv
 
 * `DB_ATLAS_USER= [incorporate this username in the connection url to your MongoClient (process.env.DB_ATLAS_USER)]`
 * `DB_ATLAS_PASSWORD= [incorporate this password in the connection url to your MongoClient (process.env.DB_ATLAS_PASSWORD)]`
-* `your connection string would look something like this:` "mongodb+srv://" + process.env.DB_ATLAS_USER + ":" + process.env.DB_ATLAS_PASSWORD + "@foodlove-i09d7.mongodb.net/test?retryWrites=true&w=majority"
+* `your connection string would lookg like this:` 
+'"mongodb+srv://" + process.env.DB_ATLAS_USER + ":" + process.env.DB_ATLAS_PASSWORD + "@foodlove-i09d7.mongodb.net/test?retryWrites=true&w=majority"'
 
 I used the following tutorial to host my database: https://codeforgeek.com/mongodb-atlas-node-js/
 
